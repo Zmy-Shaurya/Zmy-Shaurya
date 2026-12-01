@@ -142,7 +142,7 @@
       <table width="100%" border="2" cellspacing="0" cellpadding="12">
         <tr>
           <td align="center">
-            <img src="DP-900.jpg" alt="DP-900 Certificate" width="200" />
+            <img src="DP-900.png" alt="DP-900 Certificate" width="200" />
           </td>
         </tr>
       </table>
